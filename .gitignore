@@ -1,0 +1,9 @@
+venv/
+# or if you named it something else:
+.venv/
+env/
+*.ftz
+*.zip
+lang_detect.ftz
+
+lang_detect.zip
